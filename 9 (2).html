@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>webpage</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    background: pink;
+}
+
+/* Header */
+header {
+    background: black ;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Columns */
+.container {
+    column-count: 2;
+    padding: 10px;
+}
+
+/* Box */
+.box {
+    background: white;
+    margin: 10px;
+    padding: 10px;
+    display: inline-block;
+    width: 100%;
+    transition: 0.3s;
+    animation: fade 1s;
+}
+
+/* Hover transform */
+.box:hover {
+    transform: scale(1.05);
+}
+
+/* Icon */
+i {
+    color: blue;
+}
+
+/* Animation */
+@keyframes fade {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* Responsive */
+@media(max-width: 600px) {
+    .container {
+        column-count: 1;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h2> Webpage</h2>
+</header>
+
+<div class="container">
+
+    <div class="box">
+        <i class="fas fa-home"></i>
+        <p>Home Section</p>
+    </div>
+
+    <div class="box">
+        <i class="fas fa-user"></i>
+        <p>About Section</p>
+    </div>
+
+    <div class="box">
+        <i class="fas fa-phone"></i>
+        <p>Contact Section</p>
+    </div>
+
+</div>
+
+</body>
+</html>
